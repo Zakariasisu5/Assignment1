@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Smart Script Placement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Welcome</h1>
+    <p id="message">This paragraph will change when you click the button.</p>
+    <button id="revealBtn">Reveal Secret</button>
+  </main>
+
+  <!--
+    Placing the script just before </body> is a simple, high-performance choice:
+    - The HTML is parsed and DOM nodes are available for the script to access.
+    - The script doesn't block initial page render (unlike scripts in the head without `defer`).
+    You could alternatively put this script in the <head> with `defer`.
+  -->
+  <script src="script.js"></script>
+</body>
+</html>
